@@ -1,0 +1,1 @@
+Eduskunnan päätöksen mukaisesti säädetään:
