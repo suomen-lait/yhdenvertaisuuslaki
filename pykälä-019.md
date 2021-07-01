@@ -4,7 +4,7 @@ Yhdenvertaisuusvaltuutettu voi tämän lain soveltamisalalla:
 
 1) avustaa syrjinnän uhriksi joutuneita henkilöitä näiden tekemiä syrjintävalituksia tutkittaessa;
 
-2) avustaa 5—7 §:ssä tarkoitettujen edistämistoimenpiteiden suunnittelussa;
+2) avustaa 5–7 §:ssä tarkoitettujen edistämistoimenpiteiden suunnittelussa;
 
 3) antaa yleisiä suosituksia syrjinnän ehkäisemiseksi ja yhdenvertaisuuden edistämiseksi;
 

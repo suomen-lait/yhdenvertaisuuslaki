@@ -37,3 +37,4 @@
 - [27 § · Yhdenvertaisuusvaltuutetun kuuleminen](pykälä-027.md)
 - [28 § · Todistustaakka](pykälä-028.md)
 - [29 § · Voimaantulo](pykälä-029.md)
+- [Tämä laki tulee voimaan 1 päivänä heinäkuuta 2021.](muut/voimaantulo-643-2021.md)
