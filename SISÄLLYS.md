@@ -10,6 +10,7 @@
 - [2 luku · Yhdenvertaisuuden edistäminen](muut/2-luku.md)
 - [5 § · Viranomaisen velvollisuus edistää yhdenvertaisuutta](pykälä-005.md)
 - [6 § · Koulutuksen järjestäjän velvollisuus edistää yhdenvertaisuutta](pykälä-006.md)
+- [6 a § · Velvollisuus edistää yhdenvertaisuutta varhaiskasvatuksessa](pykälä-006a.md)
 - [7 § · Työnantajan velvollisuus edistää yhdenvertaisuutta](pykälä-007.md)
 - [3 luku · Syrjinnän ja vastatoimien kiellot](muut/3-luku.md)
 - [8 § · Syrjinnän kielto](pykälä-008.md)
@@ -38,3 +39,4 @@
 - [28 § · Todistustaakka](pykälä-028.md)
 - [29 § · Voimaantulo](pykälä-029.md)
 - [Tämä laki tulee voimaan 1 päivänä heinäkuuta 2021.](muut/voimaantulo-643-2021.md)
+- [Tämä laki tulee voimaan 1 päivänä kesäkuuta 2023.](muut/voimaantulo-1192-2022.md)
