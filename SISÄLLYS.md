@@ -42,3 +42,4 @@
 - [Tämä laki tulee voimaan 1 päivänä kesäkuuta 2023.](muut/voimaantulo-1192-2022.md)
 - [Tämä laki tulee voimaan 1 päivänä tammikuuta 2025.](muut/voimaantulo-907-2024.md)
 - [Tämä laki tulee voimaan 19 päivänä kesäkuuta 2026.](muut/voimaantulo-516-2026.md)
+- [Tämä laki tulee voimaan 1 päivänä lokakuuta 2026.](muut/voimaantulo-804-2026.md)
